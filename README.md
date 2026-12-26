@@ -28,12 +28,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. GitHub stats. Commits 742, PRs 38, Issues 16, Stars 52, Repos 21. Activity over the past year, current stars and repos.">
+    <img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Commits 110, PRs 0, Issues 1, Stars 0, Repos 14. Activity over the past year, current stars and repos.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-    <img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages by size. Python 56%, Jupyter Notebook 19%, Java 11%, HTML 7%, CSS 5%, Other 2%">
+    <img src="profile/cards/languages-light.svg" width="49%" alt="Languages by size. Jupyter Notebook 45%, Python 24%, TypeScript 15%, HTML 9%, Java 4%, Other 3%">
   </picture>
 </p>
 
@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 1,219 contributions, Jan 1 – Dec 31, 2025. Current · 9 days, Dec 23 – Dec 31, 2025. Longest · 26 days, Jul 6 – Jul 31, 2025">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="125 contributions, Dec 21, 2025 – Dec 26, 2026. Current · 2 days, Dec 25 – Dec 26, 2026. Longest · 2 days, Jul 10 – Jul 11, 2026">
   </picture>
 </p>
 
