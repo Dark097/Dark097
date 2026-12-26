@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="88" viewBox="0 0 296 88" role="img">
+<title>Gmail — jainriju261@gmail.com</title>
+<style>
+
+@font-face{font-family:"JetBrains Mono";font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPwABAAAAAAB8wAAAOWAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwATBEICoQEgzgLFAABNgIkAyQEIAWERgcgDAcbVgbILgbsxuUiXHBSyFgRaR8zJBaxyEe+Fg8fa2Xv/54d6g0hSCBWBCoVt2N7kwN56hwQlGeyxC518/Nz7SHmu0umCr5T/UO84aGYhmQVSoVKpkP/l/kXRlSuydiGuBzcX5qhf3+q5tkTTx4GPBeKYS4WoHzNsNDYNjqmFagGa9BYVqA259VewWpa55pbUx9OEWHgQ+EQH7NGjPAVVKdALyClUAg96kKgbbxJdRs2OQLQqgZdQOCX06nfj13GURG6EQf22TFo/1U6Fcvi8rVYHloRAWoAmvfUpRAKtTySb+ghqzwCbO+b4xReaEDSwsrw97YVwDs2K+Tu/59S3I35k6HuwR++IGfmFyZrEkJTYrh6TFd/81wa1eHC4fm6QcJwjQohYzBAICHq+QZ5BOTvIFFguAaB4RqtBtqaUtoMl1F4gMunuq91dxUSQPGALoNACwwFGngAL2E0MByAkF2CUDxz+oSO9kGze/Hq88+j6HzxRdn/2WfanY/b1Yey76Oy/5OIdpT6Pv30YPV5dL4oy+i8367eHd3eZFLA9jzzUP8XW1i9sfS9MsqiHQOyNOBBHYVa35sdpbKnWbM7n9xxlpajQzXbReex9uqRoy9Vb9V13u7ofxP63mC3mc4LJCs6lV6y7HabzEmBdFm/K0jw+QRfzV+LL5Xi27bz/2866UpSAL+tg2dnHd5cOHa0iKJgUv2uzdadt+aXEygeIjZWBmXKWTNpUagT0vUHM7+nz3KAYx/6h2/MvDxWhf2VHjrTI3x/psKkTJOnn2+AYGbSNlTHWkVlcMxKD/kzH0nny+3ah6vX43ZHhs/GXx+7Hr8zMlIIVfM6M9+mkN5mprflTI2oaw7F1kHADpALi/5aXx1yZW37qcf+lget/69ZFD/CNx8/BPDN1x/+/bfeTM4XP6MuQfBRWR4R8EPGqMNeK4+Yy2ABidQBE98kAL4WaLlf0wvq+tsKiVKlELUW3gigMN4PpYE+p8J651QzX5F6jBUQ6uaiiYJeE6muaSQN0qv9iw3Wjn1KCnBFVgguLyNGpyQvLiwhIyUNsUlAdKpwGUU1TiVFJUw+CSmEPFxVSEJVTUZJEYaHhYeL6w2MZLBOxQTJ2ejImXdPgxu265WUbaieGGB4OM3EBBZIDPFm06Pag6yEmHaZFgFJK6leYhTwEKRMVRk2tpSM+DlCFEtMSQHbYFT2uS5VA9bWDQ8I+Veiu2ca7wAA) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+
+.rise{animation:rise 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%,100%{opacity:0;transform:translateY(10px)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.pop{animation:pop 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%,100%{opacity:0;transform:scale(.12)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.flip{animation:flip 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes flip{0%,100%{opacity:0;transform:rotateY(90deg)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.drop{animation:drop 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-40px)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.draw{animation:draw 12s ease-out infinite both;transform-box:fill-box;transform-origin:top}
+@keyframes draw{0%,100%{opacity:0;transform:scaleY(0)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="294" height="86" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="animation-delay:195ms"><path transform="translate(22 26) scale(1.5)" fill="#FF5A5E" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></g><g class="rise" style="animation-delay:315ms"><text x="73" y="53" font-size="24" font-weight="700" fill="#FBF3EC" text-anchor="start">Gmail</text><path transform="translate(250 31) scale(1.0833333333333333)" fill="none" stroke="#A98F8B" stroke-width="1.9" stroke-linejoin="round" d="M5 19 19 5M6 5h13v13"/></g>
+</svg>

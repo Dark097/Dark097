@@ -1,0 +1,68 @@
+{
+  "username": "Dark097",
+  "name": "RIJU",
+  "role": "AI Explorer",
+  "location": "India",
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 152, "top": 65, "width": 780, "height": 780 },
+    "silhouette": [[5,16],[5,13],[7,9],[10,5],[13,3],[18,1],[23,1],[28,3],[32,6],[34,11],[33,17],[32,20],[33,20],[33,24],[31,27],[30,28],[29,32],[27,35],[26,40],[14,40],[13,34],[11,31],[10,29],[8,27],[8,22],[7,21]]
+  },
+  "about": [
+    { "message": "feat: scaled SeatLogic (Hybrid GraphRAG for JoSAA) on a ₹0 cloud stack", "date": "now" },
+    { "message": "learn: hybrid retrieval (BM25 + dense + RRF) & RAG evaluation", "date": "this week" },
+    { "message": "ship: deployed SeatLogic — FastAPI + LangGraph + ChromaDB on Render & Vercel", "date": "last month" },
+    { "message": "init: started building Python, ML & GenAI projects", "date": "2026" }
+  ],
+  "stack": [
+    "Python", "FastAPI", "LangGraph", "LangChain", "ChromaDB", "SQLite", "NetworkX", "FastEmbed",
+    "ONNX", "Docker", "Pandas", "Git"
+  ],
+  "projects": [
+    {
+      "name": "seatLogic",
+      "url": "https://github.com/Dark097/seatLogic",
+      "description": "Hybrid GraphRAG platform for JoSAA admissions (2020–2026) with SQLite cutoff filtering, choice-filling mistake detection, and cited official PDF rules.",
+      "language": "Python",
+      "tags": ["GraphRAG", "LangGraph", "FastAPI"]
+    },
+    {
+      "name": "Indian Union Budget 2026–27 RAG Assistant",
+      "url": "https://github.com/Dark097/indian-budget-2026-27-rag",
+      "description": "Conversational AI assistant for India's Union Budget 2026–27 with hybrid retrieval (BM25 + vector search), multi-model fallback, contextual memory, and page-level citations from official PDFs.",
+      "language": "Python",
+      "tags": ["RAG", "LangGraph", "FastAPI", "React"]
+    },
+    {
+      "name": "Heart_Disease_Tracker",
+      "url": "https://github.com/Dark097/Heart_Disease_Tracker",
+      "description": "CardioSense uses a logistic regression model to estimate heart disease risk from health indicators. A Streamlit dashboard visualizes the results with Plotly.",
+      "language": "Python",
+      "tags": ["Streamlit", "Plotly", "Pandas"]
+    },
+    {
+      "name": "DataScience-Projects",
+      "url": "https://github.com/Dark097/DataScience-Projects",
+      "description": "Notebooks and apps for spotting fake job listings, classifying spam texts, and cleaning a Netflix movie dataset for analysis.",
+      "language": "Jupyter Notebook",
+      "tags": ["Python", "ML", "Docker"]
+    }
+  ],
+  "links": [
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/rijujain" },
+    { "name": "Gmail", "url": "mailto:jainriju261@gmail.com" },
+    { "name": "GitHub", "url": "https://github.com/Dark097" },
+    { "name": "Repositories", "url": "https://github.com/Dark097?tab=repositories" }
+  ],
+  "footer": { "command": "git push origin main", "result": "Everything up-to-date" },
+  "themes": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

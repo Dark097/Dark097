@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="88" viewBox="0 0 296 88" role="img">
+<title>Repositories — https://github.com/Dark097?tab=repositories</title>
+<style>
+
+@font-face{font-family:"JetBrains Mono";font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAATAABAAAAAACPwAAARmAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAVBEICoYQhQ0LGgABNgIkAzAEIAWERgcgDAcbRQfIrgd4wzmqq/NIHYoJ7oRhpmLWc/yuGMu3TGk2Jxf8f671nfvS09WT5AMtIJOwawmFB3TEwpD//3Z5VyzJWNX+Cag/0JsVT5+iaENA7ffbd++bQShqSbJ21SSW1CoeGpHplgqETqOR8f9/bvet7b82Q7wvQjM/HS9plUjoeCdksdNdQ6f//QPKfjqpmdmEglo0oSiRzaY9vWcKNfP1PwDs6///3um/tS3A+TCRKONoTn2Fe1vbAopg2Zi0N2AYdbIw00a33QxRb4wSeCoEIgAwjjiSk5KMJwJeDTVoeH/EBLwSwH8BBLwO+rEPjM/tfG1YRRho8np4HfzXkrugm3Zo/gq8QAgSALJjUkbEScIU+wMkYbfSLMDwZLCWsRzFAUOeKyojhw0CnmBcM/7TGfOCm61FL78bWHN4Qh05IhkD5Qw0YEfSkg0Clu7PXaEipFzCEYuKAQgYQCl7ADYL2C+AAQfKOcKi1fsAUcYkxuEUlua/VFik/p45a3QRF4umrV4GEAFUAQXgF6i9aiy3WMbkk7XBo+jB5Xy1nCgt2UtGV1nkXDh+ueD6nJ/z0/zmwvET3RxFbu7f9UrR3tutzyPac8hiVi4+f9f1t273MDmv4LwKLDBRs2eCq3R3IimZF1tMBkLrTZ+cNBe3V2rLFfEygcTUfqPv0oVt2V7ujQMRS9vNYn26rKVhKfUUc9cmfhg3wvV4beoGmaJ47EqxV/AIWvqwh/Msv13YbpbWVee4np0+fwpbHbvPYUOGrHzxzH0FphbOROiu9tzzLcxms1LHLnOqxxKOJLUO2ltUuvr88Y27bdto1mP5oGBQf0LZgEzXGeuddm5VvIuM2H0y9Gr5bvw6ZjJZsUOXOexIEkkQHnSwEDGrRwlu0ds15jjiq8ttN64dsUOcvj0bmzUe/Ge65fj5a+dcjJuzrtp3GSC26//AEzf7v3qbyavHbGax9ZSVYzqL9+ZNSu3RT97LjJq6cOXcJvuxd+li26FrUxDJxJYmOgzK7oz/bjZbPa3x7HmCPDM4+WjYyMUTFjaaYYx1A0YNr3Nz81WZGtUm7ufnhmacDh+zYsoy5JEpk0cWX8zWYDw4WV+VYPtLiZkb+aS6WxK9DaFZAlKhuhhaDhgB1h0r1iEC1pfoec7/V8o9/jIO9wV4exwGln/u/4dlQ93xDVIGQHiHFpsdYFRVBTauN4YpeJZwCvuk09wqnME7CL80A94gAtFZZNxAaqvVHAPBMcSUyAMPSIGkhg/IFHqBnB6uoUQLq1BONRP4qWaaCQiiWiglUwkVEfl/rJgH4xDDF9ORpi86xQ+G6H494BQSWdMxromp+6IwNZwhJjJnHE7SovtSd4+ra1AQU047rbTTVtvl5hwXkstdUFvdDcPsHJ5fKf3AbAGx9NSf6M9pp02A65jQAF7GlfEY9cSv4n6W4r5a0C8j9Um6Jlt6NFkqeFtrz7aYMvi5lm/z5iOGhQMqXXiufYrjivf/loHE3qF/73wAAA==) format("woff2")}
+text{font-family:"JetBrains Mono",monospace;font-variant-ligatures:none}
+@media (prefers-reduced-motion:no-preference){
+
+.rise{animation:rise 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%,100%{opacity:0;transform:translateY(10px)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.pop{animation:pop 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%,100%{opacity:0;transform:scale(.12)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.flip{animation:flip 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes flip{0%,100%{opacity:0;transform:rotateY(90deg)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.drop{animation:drop 12s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+@keyframes drop{0%,100%{opacity:0;transform:translateY(-40px)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+.draw{animation:draw 12s ease-out infinite both;transform-box:fill-box;transform-origin:top}
+@keyframes draw{0%,100%{opacity:0;transform:scaleY(0)}3%,79%{opacity:1;transform:none}83%{opacity:0;transform:scale(.85)}}
+
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="294" height="86" rx="22" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<g class="flip" style="animation-delay:385ms"><path transform="translate(22 26) scale(1.5)" fill="none" stroke="#FF5A5E" stroke-width="1.9" stroke-linejoin="round" d="M5 3h14v18H5a2 2 0 0 1 0-4h14M3 19V5q0-2 2-2M9 3v8l3-2 3 2V3"/></g><g class="rise" style="animation-delay:505ms"><text x="73" y="53" font-size="24" font-weight="700" fill="#FBF3EC" text-anchor="start">Repositories</text><path transform="translate(250 31) scale(1.0833333333333333)" fill="none" stroke="#A98F8B" stroke-width="1.9" stroke-linejoin="round" d="M5 19 19 5M6 5h13v13"/></g>
+</svg>
