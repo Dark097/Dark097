@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="125 contributions, Dec 28, 2025 – Dec 28, 2026. Current · 0 days, No active days. Longest · 2 days, Jul 10 – Jul 11, 2026">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="125 contributions, Dec 28, 2025 – Dec 29, 2026. Current · 0 days, No active days. Longest · 2 days, Jul 10 – Jul 11, 2026">
   </picture>
 </p>
 
