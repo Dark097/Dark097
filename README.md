@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-    <img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Commits 110, PRs 0, Issues 1, Stars 0, Repos 14. Activity over the past year, current stars and repos.">
+    <img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats. Commits 128, PRs 0, Issues 1, Stars 0, Repos 14. Activity over the past year, current stars and repos.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-    <img src="profile/cards/streak-light.svg" width="100%" alt="125 contributions, Dec 28, 2025 – Dec 30, 2026. Current · 0 days, No active days. Longest · 2 days, Jul 10 – Jul 11, 2026">
+    <img src="profile/cards/streak-light.svg" width="100%" alt="143 contributions, Dec 28, 2025 – Dec 31, 2026. Current · 1 day, Dec 31, 2026. Longest · 2 days, Jul 10 – Jul 11, 2026">
   </picture>
 </p>
 
